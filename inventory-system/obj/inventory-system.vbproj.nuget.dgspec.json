@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Joselito\\source\\repos\\inventory-system\\inventory-system\\inventory-system.vbproj": {}
+    "D:\\projects\\programming\\inventory-system\\inventory-system\\inventory-system.vbproj": {}
   },
   "projects": {
-    "C:\\Users\\Joselito\\source\\repos\\inventory-system\\inventory-system\\inventory-system.vbproj": {
+    "D:\\projects\\programming\\inventory-system\\inventory-system\\inventory-system.vbproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Joselito\\source\\repos\\inventory-system\\inventory-system\\inventory-system.vbproj",
+        "projectUniqueName": "D:\\projects\\programming\\inventory-system\\inventory-system\\inventory-system.vbproj",
         "projectName": "inventory-system",
-        "projectPath": "C:\\Users\\Joselito\\source\\repos\\inventory-system\\inventory-system\\inventory-system.vbproj",
+        "projectPath": "D:\\projects\\programming\\inventory-system\\inventory-system\\inventory-system.vbproj",
         "packagesPath": "C:\\Users\\Joselito\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Joselito\\source\\repos\\inventory-system\\inventory-system\\obj\\",
+        "outputPath": "D:\\projects\\programming\\inventory-system\\inventory-system\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
